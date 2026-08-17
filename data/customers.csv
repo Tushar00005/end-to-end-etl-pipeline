@@ -1,0 +1,157 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,customer_segment
+140,  Pooja ,sharma,pooja.sharma140@example.com,9148766522,Pune,Maharashtra,2023-09-06,Regular
+4,Karthik,Chandran,karthik.chandran4@example.com,9485451171,Coimbatore,Tamil Nadu,11/09/2023,Regular
+26,ADITYA,JOSHI,adityajoshi26,9519212169,Chennai,Tamil Nadu,13/03/2024,New
+103,Anita,sharma,anita.sharma103@example.com,9207918827,Kochi,Kerala,12/12/2023,Regular
+16,Deepa,Gupta,deepa.gupta16@example.com,9992994062,Delhi,Delhi,2022-09-03,Premium
+52,  Prakash ,VERMA,prakash.verma52@example.com,9804436922,Kochi,Kerala,2024-02-08,VIP
+149,  Sanjay ,Gupta,sanjay.gupta149@example.com,9777944609,Hyderabad,Telangana,09-10-2022,Regular
+7,SANJAY,MEHTA,sanjay.mehta7@example.com,9819595113,Coimbatore,Tamil Nadu,01-12-2023,Regular
+42,  Arjun ,PILLAI,arjun.pillai42@example.com,9174539964,Mumbai,Maharashtra,13/10/2022,VIP
+68,  Pooja ,gupta,pooja.gupta68@example.com,9289125618,Madurai,Tamil Nadu,29/10/2023,VIP
+41,  Aditya ,Mehta,aditya.mehta41@example.com,9594246837,Chennai,Tamil Nadu,2024-04-20,Premium
+114,  Ritu ,verma,ritu.verma114@example.com,9948988297,Madurai,Tamil Nadu,28-09-2022,Regular
+78,  Anjali ,Kumar,anjali.kumar78@example.com,9530256336,Pune,Maharashtra,14-08-2023,Regular
+129,  Naveen ,Patel,naveen.patel129@example.com,9222851168,Ahmedabad,Gujarat,29-10-2023,Premium
+39,DEEPA,Verma,deepa.verma39@example.com,9970559510,Hyderabad,Telangana,2023-02-27,Premium
+43,ritu,Mehta,ritu.mehta43@example.com,9380477683,Kolkata,West Bengal,2022-09-29,Regular
+32,rahul,Patel,rahul.patel32@example.com,9173864104,Mumbai,Maharashtra,14/01/2023,Premium
+93,  Meena ,Patel,meena.patel93@example.com,9221827951,Chennai,Tamil Nadu,01-05-2022,Premium
+118,  Swati ,IYER,swati.iyer118@example.com,9897940629,Kochi,Kerala,08/07/2023,Premium
+121,Sneha,mehta,sneha.mehta121@example.com,9786650291,Delhi,Delhi,2022-01-22,New
+122,DIVYA,Iyer,divya.iyer122@example.com,9695076080,Ahmedabad,Gujarat,2022-08-10,New
+146,Divya,gupta,divya.gupta146@example.com,9669732591,Hyderabad,Telangana,05/03/2024,New
+59,  Lakshmi ,REDDY,lakshmireddy59,9460916347,Pune,Maharashtra,28/03/2024,Premium
+73,aditya,verma,aditya.verma73@example.com,9608159580,Mumbai,Maharashtra,19/12/2022,New
+48,  Deepa ,singh,deepa.singh48@example.com,9426283245,Pune,Maharashtra,17-03-2023,New
+6,PRAKASH,SHARMA,prakash.sharma6@example.com,9349957310,Chennai,Tamil Nadu,25/01/2023,VIP
+54,  Vijay ,joshi,vijay.joshi54@example.com,9270894498,Delhi,Delhi,02/05/2023,New
+145,POOJA,MEHTA,pooja.mehta145@example.com,96626-00500,Bengaluru,Karnataka,10/06/2024,New
+110,meena,Chandran,meena.chandran110@example.com,9766676815,Mumbai,Maharashtra,13-02-2024,Premium
+5,Anita,MENON,anita.menon5@example.com,9414797776,Kolkata,West Bengal,26/09/2023,Premium
+133,  Pooja ,gupta,pooja.gupta133@example.com,9408839723,Madurai,Tamil Nadu,2022-12-27,Premium
+13,Swati,mehta,swati.mehta13@example.com,9906248900,Chennai,Tamil Nadu,19/10/2023,Regular
+15,SANJAY,Nair,,,,Tamil Nadu,08-03-2024,
+25,Priya,Pillai,priya.pillai25@example.com,9353810544,Kolkata,West Bengal,13/05/2023,Premium
+84,POOJA,sharma,pooja.sharma84@example.com,9385220694,Kolkata,West Bengal,2022-03-15,Premium
+150,kavya,PATEL,kavya.patel150@example.com,9161085229,Bengaluru,Karnataka,2022-10-21,Regular
+9,RITU,Gupta,ritu.gupta9@example.com,9530747414,Chennai,Tamil Nadu,05-08-2022,New
+28,Anita,gupta,anita.gupta28@example.com,9670292350,Chennai,Tamil Nadu,2023-06-05,Premium
+89,pooja,verma,pooja.verma89@example.com,9973559879,Delhi,Delhi,07/02/2022,Regular
+44,deepa,RAO,deepa.rao44@example.com,96491-36331,Coimbatore,Tamil Nadu,2023-08-14,New
+74,kavya,VERMA,kavya.verma74@example.com,9229553265,Delhi,Delhi,2022-11-20,Premium
+71,rohit,nair,rohitnair71,93051-45276,Ahmedabad,Gujarat,08/01/2024,VIP
+13,Swati,mehta,swati.mehta13@example.com,9906248900,Chennai,Tamil Nadu,19/10/2023,Regular
+85,meena,SINGH,meena.singh85@example.com,9839462365,Vizag,Andhra Pradesh,17/02/2023,VIP
+23,Anita,Kumar,anita.kumar23@example.com,9464323393,Madurai,Tamil Nadu,2022-04-22,Premium
+18,  Swati ,Iyer,swati.iyer18@example.com,9910959828,Pune,Maharashtra,25-07-2022,New
+126,Naveen,patel,naveen.patel126@example.com,9807491789,Mumbai,Maharashtra,15-04-2023,Regular
+69,naveen,RAO,naveen.rao69@example.com,9991990632,Vizag,Andhra Pradesh,13/10/2022,Premium
+24,KARTHIK,PATEL,karthik.patel24@example.com,9596743109,Delhi,Delhi,19/03/2022,Regular
+137,Anita,pillai,anita.pillai137@example.com,9503935666,Chennai,Tamil Nadu,2022-12-16,New
+96,manoj,nair,manoj.nair96@example.com,9730219579,Chennai,Tamil Nadu,07/11/2023,Premium
+138,Meena,Verma,meena.verma138@example.com,9910069356,Coimbatore,Tamil Nadu,2023-11-22,New
+87,Vijay,Pillai,vijay.pillai87@example.com,9799552991,Pune,Maharashtra,2022-10-12,VIP
+58,  Vijay ,Singh,vijay.singh58@example.com,9420632895,Kochi,Kerala,23/05/2024,Premium
+46,kavya,rao,kavya.rao46@example.com,9233815413,Bengaluru,Karnataka,04-11-2022,New
+36,arjun,Gupta,arjun.gupta36@example.com,9692362342,Hyderabad,Telangana,2023-07-29,Regular
+116,lakshmi,kumar,lakshmi.kumar116@example.com,9167878777,Ahmedabad,Gujarat,21-04-2023,New
+51,VIKRAM,KUMAR,vikram.kumar51@example.com,99251-59146,Chennai,Tamil Nadu,01-03-2023,Premium
+125,  Suresh ,kumar,suresh.kumar125@example.com,9168244921,Hyderabad,Telangana,07/03/2024,Regular
+35,prakash,gupta,prakash.gupta35@example.com,91545-44899,Mumbai,Maharashtra,10/03/2023,Regular
+77,  Prakash ,Iyer,prakash.iyer77@example.com,9716396766,Madurai,Tamil Nadu,06/05/2023,New
+97,naveen,PATEL,naveen.patel97@example.com,9683503591,Delhi,Delhi,2022-11-26,Premium
+20,ARJUN,singh,arjun.singh20@example.com,9176228245,Kolkata,West Bengal,2022-03-02,Regular
+99,RITU,CHANDRAN,,,,Tamil Nadu,28/08/2023,
+66,RAHUL,Singh,rahul.singh66@example.com,9423821937,Vizag,Andhra Pradesh,2023-09-07,Regular
+83,Prakash,mehta,prakash.mehta83@example.com,9384063364,Delhi,Delhi,03-10-2023,Premium
+11,  Anita ,SINGH,anita.singh11@example.com,9248532577,Kochi,Kerala,2022-04-04,Regular
+12,  Vikram ,pillai,vikram.pillai12@example.com,9509760584,Hyderabad,Telangana,25-04-2023,New
+147,ANITA,Mehta,anita.mehta147@example.com,9374843786,Madurai,Tamil Nadu,2023-09-09,Regular
+141,KARTHIK,NAIR,karthik.nair141@example.com,92288-32213,Mumbai,Maharashtra,04/02/2024,Premium
+88,Sanjay,MEHTA,sanjay.mehta88@example.com,9457887167,Delhi,Delhi,2022-04-18,New
+10,  Karthik ,pillai,karthik.pillai10@example.com,93844-12919,Delhi,Delhi,02-02-2024,New
+144,sneha,Rao,sneha.rao144@example.com,9763706947,Chennai,Tamil Nadu,08/12/2023,Regular
+135,Pooja,mehta,pooja.mehta135@example.com,9990626742,Kolkata,West Bengal,2022-01-30,New
+30,pooja,PILLAI,pooja.pillai30@example.com,9869005091,Ahmedabad,Gujarat,29/09/2022,Premium
+40,  Anita ,joshi,anita.joshi40@example.com,9970535450,Coimbatore,Tamil Nadu,13-06-2022,Regular
+136,prakash,CHANDRAN,prakashchandran136,9253815116,Pune,Maharashtra,2023-02-15,Premium
+123,Vijay,IYER,vijay.iyer123@example.com,9255357534,Ahmedabad,Gujarat,08/07/2023,Premium
+119,  Pooja ,pillai,pooja.pillai119@example.com,94003-68694,Bengaluru,Karnataka,2023-01-15,VIP
+104,priya,GUPTA,priya.gupta104@example.com,9256304376,Chennai,Tamil Nadu,26-02-2023,Premium
+60,Naveen,JOSHI,naveen.joshi60@example.com,98118-90569,Hyderabad,Telangana,21/10/2023,Premium
+90,Rohit,NAIR,rohit.nair90@example.com,9985758835,Coimbatore,Tamil Nadu,05-11-2023,VIP
+45,Priya,verma,,,,Kerala,30-01-2024,
+37,RAHUL,joshi,rahuljoshi37,9496442646,Vizag,Andhra Pradesh,01/06/2022,Premium
+7,SANJAY,MEHTA,sanjay.mehta7@example.com,9819595113,Coimbatore,Tamil Nadu,01-12-2023,Regular
+142,VIKRAM,rao,,,,West Bengal,15/03/2022,
+53,  Divya ,Iyer,divya.iyer53@example.com,9230307805,Vizag,Andhra Pradesh,31/03/2024,New
+134,VIKRAM,Pillai,vikram.pillai134@example.com,9697285504,Delhi,Delhi,20/02/2024,Premium
+62,vijay,Mehta,vijay.mehta62@example.com,9904258674,Kochi,Kerala,2022-12-25,Regular
+128,DEEPA,IYER,deepa.iyer128@example.com,9728530544,Bengaluru,Karnataka,29/11/2022,New
+31,  Ritu ,PILLAI,ritu.pillai31@example.com,91778-92576,Pune,Maharashtra,29-09-2023,Regular
+109,Ritu,rao,ritu.rao109@example.com,9935705734,Pune,Maharashtra,20-02-2022,VIP
+14,  Meena ,Rao,meena.rao14@example.com,9872751234,Hyderabad,Telangana,2023-05-28,Regular
+56,divya,nair,divya.nair56@example.com,9261953189,Coimbatore,Tamil Nadu,2023-12-12,Premium
+76,MEENA,REDDY,,,,Tamil Nadu,2022-02-16,
+115,naveen,gupta,naveen.gupta115@example.com,9785637052,Madurai,Tamil Nadu,21-04-2022,Premium
+102,  Rohit ,pillai,rohitpillai102,9173466219,Vizag,Andhra Pradesh,02/12/2023,Premium
+33,naveen,mehta,naveen.mehta33@example.com,9966616964,Kolkata,West Bengal,09-01-2022,New
+81,DEEPA,verma,deepa.verma81@example.com,98091-29316,Bengaluru,Karnataka,2022-09-03,Regular
+17,  Ganesh ,Sharma,,,,Karnataka,12-05-2022,
+92,  Swati ,iyer,swati.iyer92@example.com,9130998324,Pune,Maharashtra,2023-09-16,Premium
+100,  Naveen ,Sharma,naveen.sharma100@example.com,9540211187,Kolkata,West Bengal,2022-06-08,VIP
+101,  Suresh ,gupta,suresh.gupta101@example.com,9452794611,Ahmedabad,Gujarat,29-05-2024,VIP
+75,  Karthik ,REDDY,karthik.reddy75@example.com,9916267011,Vizag,Andhra Pradesh,2022-10-17,Premium
+86,Naveen,SHARMA,naveen.sharma86@example.com,9748232591,Ahmedabad,Gujarat,2022-04-04,Regular
+2,Ganesh,Rao,ganesh.rao2@example.com,9642621108,Chennai,Tamil Nadu,2023-07-29,VIP
+131,rohit,Pillai,rohit.pillai131@example.com,96092-41268,Pune,Maharashtra,2024-05-01,Regular
+47,  Ritu ,rao,ritu.rao47@example.com,9236674237,Coimbatore,Tamil Nadu,12/11/2023,Premium
+113,anjali,nair,anjali.nair113@example.com,99635-38119,Delhi,Delhi,2022-03-19,Premium
+72,  Swati ,chandran,swati.chandran72@example.com,9581223755,Mumbai,Maharashtra,06/04/2022,Premium
+112,  Meena ,Gupta,meena.gupta112@example.com,9944511703,Vizag,Andhra Pradesh,10-01-2023,New
+57,rahul,rao,,,,Kerala,07/03/2023,
+127,  Priya ,menon,priya.menon127@example.com,9864935082,Kochi,Kerala,2022-03-17,New
+64,RITU,SHARMA,ritu.sharma64@example.com,9923450567,Ahmedabad,Gujarat,13-09-2023,Regular
+19,aditya,PILLAI,aditya.pillai19@example.com,95847-79555,Madurai,Tamil Nadu,2022-08-19,New
+106,sanjay,nair,sanjaynair106,9963968184,Delhi,Delhi,22-10-2022,Premium
+65,vijay,Mehta,vijay.mehta65@example.com,9434961542,Hyderabad,Telangana,20/01/2023,Premium
+25,Priya,Pillai,priya.pillai25@example.com,9353810544,Kolkata,West Bengal,13/05/2023,Premium
+55,vijay,reddy,vijay.reddy55@example.com,9356888294,Madurai,Tamil Nadu,21-03-2022,New
+29,RAHUL,SINGH,rahul.singh29@example.com,9711684318,Bengaluru,Karnataka,2023-09-01,Regular
+117,SANJAY,Rao,sanjay.rao117@example.com,9426808977,Bengaluru,Karnataka,2022-04-29,Premium
+79,vikram,Iyer,vikram.iyer79@example.com,9227186396,Ahmedabad,Gujarat,03-03-2023,Premium
+4,Karthik,Chandran,karthik.chandran4@example.com,9485451171,Coimbatore,Tamil Nadu,11/09/2023,Regular
+50,manoj,Pillai,manoj.pillai50@example.com,9906528433,Madurai,Tamil Nadu,2022-11-14,Premium
+95,SWATI,iyer,swati.iyer95@example.com,9246574716,Kochi,Kerala,10/10/2022,New
+21,Priya,mehta,priya.mehta21@example.com,9818309417,Coimbatore,Tamil Nadu,2023-07-07,VIP
+38,Priya,NAIR,priya.nair38@example.com,9367930513,Coimbatore,Tamil Nadu,29-12-2022,VIP
+49,NAVEEN,menon,naveen.menon49@example.com,9954725078,Delhi,Delhi,2023-11-06,New
+80,  Vijay ,PATEL,vijay.patel80@example.com,9731924051,Kochi,Kerala,09-11-2022,Regular
+124,SNEHA,Pillai,sneha.pillai124@example.com,9946571918,Chennai,Tamil Nadu,2022-11-28,Premium
+34,ritu,Sharma,ritu.sharma34@example.com,9897163846,Hyderabad,Telangana,06/10/2022,Premium
+8,DEEPA,Pillai,deepa.pillai8@example.com,9389854268,Hyderabad,Telangana,18-10-2023,Premium
+63,Vijay,Pillai,vijay.pillai63@example.com,9121882877,Chennai,Tamil Nadu,2022-09-02,VIP
+130,  Pooja ,MENON,pooja.menon130@example.com,9528133274,Mumbai,Maharashtra,08/04/2022,VIP
+98,  Ganesh ,Rao,ganesh.rao98@example.com,9607854378,Mumbai,Maharashtra,10/04/2024,VIP
+111,Sanjay,SHARMA,sanjay.sharma111@example.com,9135824891,Madurai,Tamil Nadu,2024-01-20,Regular
+105,  Anjali ,iyer,anjali.iyer105@example.com,9634366139,Bengaluru,Karnataka,2022-05-27,VIP
+70,  Vijay ,MENON,vijaymenon70,9448981305,Ahmedabad,Gujarat,06/08/2022,New
+91,pooja,kumar,pooja.kumar91@example.com,9771527524,Mumbai,Maharashtra,2022-02-22,New
+130,  Pooja ,MENON,pooja.menon130@example.com,9528133274,Mumbai,Maharashtra,08/04/2022,VIP
+61,naveen,IYER,naveen.iyer61@example.com,9588229686,Chennai,Tamil Nadu,19/02/2024,New
+3,divya,Menon,divya.menon3@example.com,9271432881,Ahmedabad,Gujarat,15/12/2022,Premium
+67,kavya,Patel,kavya.patel67@example.com,94663-94187,Kochi,Kerala,07/03/2023,Regular
+82,  Anjali ,kumar,anjali.kumar82@example.com,94127-37284,Kochi,Kerala,23-10-2022,New
+27,  Pooja ,Verma,pooja.verma27@example.com,9333754555,Vizag,Andhra Pradesh,17-08-2023,Regular
+143,Pooja,KUMAR,pooja.kumar143@example.com,9715683222,Delhi,Delhi,18/10/2023,New
+94,lakshmi,joshi,lakshmi.joshi94@example.com,9546129354,Vizag,Andhra Pradesh,2023-04-29,VIP
+120,Naveen,reddy,naveen.reddy120@example.com,9792377512,Coimbatore,Tamil Nadu,12/02/2023,Premium
+139,  Naveen ,pillai,naveen.pillai139@example.com,9393310667,Kochi,Kerala,2023-06-09,New
+108,Aditya,Mehta,aditya.mehta108@example.com,9485429460,Delhi,Delhi,18/12/2023,Regular
+148,  Anjali ,CHANDRAN,anjali.chandran148@example.com,9915911873,Madurai,Tamil Nadu,29-11-2023,New
+22,  Divya ,Chandran,divya.chandran22@example.com,9807577342,Delhi,Delhi,10/03/2023,VIP
+1,sanjay,Sharma,sanjay.sharma1@example.com,98907-79946,Chennai,Tamil Nadu,29-01-2024,Regular
+132,pooja,Sharma,,,,Andhra Pradesh,30/07/2023,
+114,  Ritu ,verma,ritu.verma114@example.com,9948988297,Madurai,Tamil Nadu,28-09-2022,Regular
+107,rahul,menon,rahul.menon107@example.com,9841218491,Coimbatore,Tamil Nadu,15/05/2024,Premium

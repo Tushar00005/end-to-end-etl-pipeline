@@ -1,0 +1,561 @@
+order_id,customer_id,product_name,category,quantity,unit_price,order_date,status
+16,26,Yoga Mat,Fitness,3.0,799.0,21/10/2023,pending
+11,60,Running Shoes,Footwear,2.0,2199.0,2024-04-25,cancelled
+80,134,Ballpoint Pen Pack,Stationery,1.0,99.0,2024-05-15,Returned
+135,104,Water Bottle,Accessories,2.0,349.0,2024-02-10,PENDING
+94,100,Laptop Stand,Accessories,3.0,899.0,05/04/2024,completed
+505,18,Running Shoes,Footwear,0.0,2199.0,02/07/2024,cancelled
+466,120,Mechanical Keyboard,Electronics,4.0,2499.0,21/04/2024,Pending
+54,86,Desk Lamp,Furniture,4.0,699.0,2024-06-11,cancelled
+389,142,USB-C Cable,Electronics,5.0,199.0,2023-11-26,completed
+213,13,Notebook Set,Stationery,5.0,149.0,25/02/2023,COMPLETED
+115,98,Mechanical Keyboard,Electronics,5.0,2499.0,2023-03-17,Cancelled
+372,100,Yoga Mat,Fitness,4.0,Rs.799.0,09-03-2023,CANCELLED
+270,147,Ballpoint Pen Pack,Stationery,1.0,99.0,02/05/2023,Completed
+180,79,Mechanical Keyboard,Electronics,2.0,2499.0,2024-05-18,pending
+144,127,Running Shoes,Footwear,5.0,2199.0,10/07/2024,completed
+429,118,Dumbbell Set,Fitness,2.0,2999.0,01-25-2024,CANCELLED
+44,147,Notebook Set,Stationery,5.0,149.0,12/07/2024,CANCELLED
+310,21,Yoga Mat,Fitness,3.0,799.0,2024-07-05,cancelled
+170,45,Mechanical Keyboard,Electronics,1.0,2499.0,17/06/2023,cancelled
+246,46,Study Table,Furniture,0.0,4200.0,06-22-2023,PENDING
+316,133,Dumbbell Set,Fitness,3.0,2999.0,2023-02-17,Cancelled
+179,164,Wireless Mouse,Electronics,2.0,499.0,10/01/2023,completed
+23,119,Bluetooth Speaker,Electronics,4.0,1799.0,03-06-2023,Returned
+183,81,Dumbbell Set,Fitness,4.0,2999.0,22/11/2023,Cancelled
+465,115,Backpack,Accessories,3.0,1599.0,2024-06-30,returned
+423,145,Dumbbell Set,Fitness,2.0,2999.0,2023-05-02,Cancelled
+349,31,Dumbbell Set,Fitness,1.0,2999.0,01-07-2023,COMPLETED
+536,86,Bluetooth Speaker,Electronics,1.0,1799.0,2024-01-08,COMPLETED
+449,55,Wireless Mouse,Electronics,2.0,499.0,11/03/2023,cancelled
+96,144,Laptop Stand,Accessories,4.0,899.0,2023-11-07,Pending
+272,88,Study Table,Furniture,1.0,4200.0,12-06-2023,returned
+57,7,Backpack,Accessories,4.0,1599.0,08-15-2024,pending
+428,52,Desk Lamp,Furniture,2.0,699.0,03-25-2024,returned
+244,129,Mechanical Keyboard,Electronics,4.0,2499.0,2023-06-04,PENDING
+483,146,Ballpoint Pen Pack,Stationery,3.0,99.0,2023-03-23,CANCELLED
+219,147,Dumbbell Set,Fitness,5.0,2999.0,2023-05-31,Returned
+340,71,Desk Lamp,Furniture,4.0,699.0,2024-08-23,completed
+231,46,Yoga Mat,Fitness,4.0,799.0,17/06/2023,COMPLETED
+28,47,Running Shoes,Footwear,3.0,2199.0,30/10/2023,returned
+3,11,Laptop Stand,Accessories,4.0,899.0,12/06/2023,CANCELLED
+142,99,Running Shoes,Footwear,5.0,2199.0,18/05/2024,RETURNED
+401,92,USB-C Cable,Electronics,2.0,199.0,2023-09-13,CANCELLED
+358,25,Ballpoint Pen Pack,Stationery,3.0,99.0,24/07/2024,Cancelled
+167,107,Notebook Set,Stationery,4.0,149.0,06/06/2023,COMPLETED
+84,98,Ballpoint Pen Pack,Stationery,4.0,99.0,2024-07-06,Cancelled
+60,121,Yoga Mat,Fitness,1.0,799.0,28/07/2024,returned
+33,81,Water Bottle,Accessories,3.0,349.0,10/07/2023,returned
+468,122,Mechanical Keyboard,Electronics,3.0,2499.0,17/10/2023,pending
+292,136,Ballpoint Pen Pack,Stationery,5.0,99.0,2023-01-10,CANCELLED
+132,37,Study Table,Furniture,3.0,4200.0,17/06/2024,CANCELLED
+14,42,Office Chair,Furniture,4.0,5499.0,2024-03-23,PENDING
+476,104,Yoga Mat,Fitness,2.0,Rs.799.0,2024-07-16,completed
+330,60,Dumbbell Set,Fitness,1.0,2999.0,23/02/2024,Pending
+107,104,Ballpoint Pen Pack,Stationery,5.0,99.0,11-04-2023,completed
+473,98,Study Table,Furniture,4.0,Rs.4200.0,2023-08-11,Completed
+197,100,Study Table,Furniture,2.0,4200.0,01-03-2024,completed
+293,63,Wireless Mouse,Electronics,3.0,499.0,27/04/2023,cancelled
+241,143,USB-C Cable,Electronics,3.0,199.0,09-22-2023,pending
+326,5,Laptop Stand,Accessories,5.0,899.0,2024-03-05,Completed
+225,13,Bluetooth Speaker,Electronics,4.0,1799.0,21/01/2023,CANCELLED
+296,55,Yoga Mat,Fitness,4.0,799.0,03-21-2024,completed
+18,61,Office Chair,Furniture,1.0,5499.0,2024-04-13,COMPLETED
+276,12,Dumbbell Set,Fitness,5.0,2999.0,04-13-2024,PENDING
+206,82,USB-C Cable,Electronics,1.0,199.0,10/12/2023,COMPLETED
+387,116,Office Chair,Furniture,3.0,5499.0,02/06/2024,Pending
+408,34,Desk Lamp,Furniture,2.0,699.0,02-09-2024,pending
+289,40,Wireless Mouse,Electronics,2.0,499.0,05/11/2023,Cancelled
+201,37,Desk Lamp,Furniture,1.0,699.0,16/03/2023,returned
+236,96,Running Shoes,Footwear,5.0,2199.0,21/04/2023,COMPLETED
+223,26,Desk Lamp,Furniture,3.0,699.0,25/02/2024,returned
+504,69,USB-C Cable,Electronics,3.0,199.0,06-11-2024,RETURNED
+81,132,Notebook Set,Stationery,4.0,149.0,11-12-2023,COMPLETED
+518,45,Backpack,Accessories,1.0,1599.0,04-01-2023,CANCELLED
+364,21,Laptop Stand,Accessories,2.0,899.0,04-29-2024,Completed
+437,86,Backpack,Accessories,2.0,1599.0,22/02/2023,CANCELLED
+47,82,Laptop Stand,Accessories,4.0,899.0,2023-05-25,COMPLETED
+322,42,USB-C Cable,Electronics,5.0,199.0,2023-02-27,Cancelled
+218,108,Running Shoes,Footwear,4.0,2199.0,2023-11-03,returned
+42,137,Mechanical Keyboard,Electronics,5.0,2499.0,2024-08-17,pending
+266,135,Desk Lamp,Furniture,5.0,699.0,12-13-2023,COMPLETED
+378,4,Mechanical Keyboard,Electronics,2.0,2499.0,09-11-2023,Completed
+469,28,Study Table,Furniture,5.0,4200.0,29/06/2024,returned
+254,13,Bluetooth Speaker,Electronics,1.0,1799.0,14/07/2024,returned
+208,43,Dumbbell Set,Fitness,4.0,2999.0,13/07/2024,COMPLETED
+502,28,USB-C Cable,Electronics,5.0,199.0,19/04/2023,Cancelled
+345,124,Mechanical Keyboard,Electronics,3.0,2499.0,08-14-2023,PENDING
+394,78,Mechanical Keyboard,Electronics,2.0,2499.0,08-25-2023,Returned
+308,81,Notebook Set,Stationery,-1.0,149.0,22/03/2024,Cancelled
+444,17,Office Chair,Furniture,4.0,5499.0,09/10/2023,returned
+404,112,Notebook Set,Stationery,1.0,149.0,01-12-2023,Returned
+212,49,Notebook Set,Stationery,5.0,149.0,09-29-2023,CANCELLED
+253,66,Desk Lamp,Furniture,5.0,699.0,02-19-2023,completed
+495,26,Office Chair,Furniture,5.0,5499.0,09-05-2023,pending
+355,147,USB-C Cable,Electronics,5.0,199.0,2023-10-04,RETURNED
+256,27,Running Shoes,Footwear,5.0,2199.0,19/04/2023,pending
+41,133,Dumbbell Set,Fitness,3.0,2999.0,18/07/2024,pending
+376,88,Notebook Set,Stationery,3.0,149.0,16/01/2024,COMPLETED
+13,65,Wireless Mouse,Electronics,4.0,499.0,04-16-2023,COMPLETED
+29,43,Bluetooth Speaker,Electronics,4.0,Rs.1799.0,12-28-2023,RETURNED
+159,27,Study Table,Furniture,3.0,4200.0,05-17-2023,Pending
+230,119,Running Shoes,Footwear,4.0,2199.0,2023-02-01,CANCELLED
+312,10,Running Shoes,Footwear,3.0,2199.0,04-28-2024,PENDING
+165,146,Notebook Set,Stationery,3.0,149.0,2024-04-27,completed
+357,144,Yoga Mat,Fitness,5.0,799.0,2023-06-17,PENDING
+313,75,USB-C Cable,Electronics,4.0,199.0,01-08-2024,completed
+157,55,Ballpoint Pen Pack,Stationery,1.0,99.0,2024-03-31,completed
+136,100,Wireless Mouse,Electronics,2.0,499.0,03-06-2023,completed
+369,94,Notebook Set,Stationery,3.0,Rs.149.0,2024-06-19,CANCELLED
+384,138,Desk Lamp,Furniture,1.0,699.0,07-25-2024,CANCELLED
+72,66,Bluetooth Speaker,Electronics,0.0,1799.0,08-04-2024,Pending
+506,15,Water Bottle,Accessories,1.0,349.0,2023-12-15,RETURNED
+1,130,Notebook Set,Stationery,4.0,149.0,12/02/2023,PENDING
+535,86,Running Shoes,Footwear,1.0,2199.0,07-09-2024,pending
+386,126,Laptop Stand,Accessories,5.0,899.0,24/04/2024,Pending
+346,91,Running Shoes,Footwear,0.0,2199.0,06/04/2023,Cancelled
+119,22,Bluetooth Speaker,Electronics,5.0,1799.0,08-08-2024,pending
+141,74,USB-C Cable,Electronics,2.0,199.0,24/02/2023,COMPLETED
+123,35,Office Chair,Furniture,3.0,5499.0,05/05/2024,PENDING
+305,14,Yoga Mat,Fitness,5.0,799.0,10-25-2023,COMPLETED
+418,136,Office Chair,Furniture,3.0,5499.0,19/01/2023,CANCELLED
+129,91,USB-C Cable,Electronics,5.0,199.0,14/02/2024,Returned
+439,128,Running Shoes,Footwear,1.0,2199.0,08-11-2023,RETURNED
+139,35,Study Table,Furniture,1.0,4200.0,01-18-2024,pending
+543,139,Dumbbell Set,Fitness,2.0,2999.0,22/01/2023,Pending
+450,2,Mechanical Keyboard,Electronics,3.0,2499.0,2023-01-30,PENDING
+550,140,Running Shoes,Footwear,3.0,2199.0,10-24-2023,pending
+529,119,Office Chair,Furniture,1.0,5499.0,2023-09-10,CANCELLED
+525,112,USB-C Cable,Electronics,2.0,199.0,01/02/2024,PENDING
+31,113,Wireless Mouse,Electronics,2.0,499.0,11/01/2024,returned
+274,28,Wireless Mouse,Electronics,2.0,499.0,2024-02-24,cancelled
+67,26,Notebook Set,Stationery,3.0,149.0,2023-05-21,PENDING
+544,60,Yoga Mat,Fitness,5.0,799.0,12-18-2023,CANCELLED
+267,64,Ballpoint Pen Pack,Stationery,3.0,99.0,06-02-2023,Completed
+339,131,Running Shoes,Footwear,2.0,2199.0,2024-01-04,Completed
+309,85,Dumbbell Set,Fitness,4.0,2999.0,09/11/2023,Completed
+475,78,Dumbbell Set,Fitness,4.0,2999.0,04-02-2023,completed
+260,45,Yoga Mat,Fitness,1.0,799.0,17/11/2023,Completed
+275,31,Dumbbell Set,Fitness,4.0,2999.0,07-15-2023,Cancelled
+70,75,Dumbbell Set,Fitness,-1.0,2999.0,10/12/2023,returned
+462,144,Running Shoes,Footwear,1.0,2199.0,23/11/2023,pending
+249,158,Laptop Stand,Accessories,3.0,899.0,05-30-2024,Cancelled
+232,13,USB-C Cable,Electronics,5.0,199.0,08-15-2023,pending
+288,97,Wireless Mouse,Electronics,4.0,499.0,06-14-2023,Cancelled
+299,2,Water Bottle,Accessories,5.0,349.0,02-16-2023,COMPLETED
+519,143,Laptop Stand,Accessories,2.0,899.0,04-08-2023,cancelled
+324,121,Yoga Mat,Fitness,4.0,799.0,05-27-2023,pending
+524,61,Bluetooth Speaker,Electronics,4.0,1799.0,2023-08-14,returned
+45,104,Office Chair,Furniture,4.0,Rs.5499.0,26/03/2024,RETURNED
+396,110,Dumbbell Set,Fitness,1.0,2999.0,02-16-2024,cancelled
+388,94,Desk Lamp,Furniture,5.0,699.0,05/07/2024,pending
+110,146,Ballpoint Pen Pack,Stationery,3.0,Rs.99.0,10-15-2023,Completed
+9,139,Yoga Mat,Fitness,5.0,799.0,05-15-2023,Returned
+333,102,Desk Lamp,Furniture,2.0,699.0,2024-05-09,cancelled
+499,65,Office Chair,Furniture,4.0,Rs.5499.0,09/04/2024,returned
+391,100,Water Bottle,Accessories,4.0,349.0,2023-09-20,Cancelled
+284,76,Laptop Stand,Accessories,5.0,899.0,04-15-2023,pending
+510,15,Study Table,Furniture,1.0,4200.0,19/06/2024,pending
+489,45,Dumbbell Set,Fitness,5.0,2999.0,2024-01-14,cancelled
+278,27,Notebook Set,Stationery,5.0,149.0,29/01/2024,PENDING
+481,131,Notebook Set,Stationery,5.0,149.0,2023-08-20,returned
+312,10,Running Shoes,Footwear,3.0,2199.0,04-28-2024,PENDING
+86,140,Notebook Set,Stationery,5.0,149.0,16/04/2024,PENDING
+400,158,Laptop Stand,Accessories,3.0,899.0,10-10-2023,Pending
+222,134,Desk Lamp,Furniture,4.0,699.0,08-03-2024,Completed
+335,42,Mechanical Keyboard,Electronics,,,,
+62,72,Running Shoes,Footwear,3.0,2199.0,01/11/2023,pending
+490,47,Desk Lamp,Furniture,5.0,699.0,2023-03-28,PENDING
+91,143,Backpack,Accessories,2.0,1599.0,2024-05-22,cancelled
+464,121,Dumbbell Set,Fitness,1.0,Rs.2999.0,12/03/2024,pending
+351,33,Wireless Mouse,Electronics,5.0,499.0,2024-07-07,CANCELLED
+287,51,Desk Lamp,Furniture,2.0,699.0,2023-03-18,pending
+12,113,Ballpoint Pen Pack,Stationery,3.0,99.0,2024-03-04,pending
+163,53,Running Shoes,Footwear,5.0,2199.0,10-30-2023,Completed
+138,101,Backpack,Accessories,1.0,1599.0,06-26-2023,cancelled
+17,2,Dumbbell Set,Fitness,-1.0,2999.0,07-15-2024,Returned
+117,27,USB-C Cable,Electronics,1.0,199.0,07-22-2024,Returned
+374,116,Office Chair,Furniture,5.0,5499.0,2023-06-05,Completed
+49,120,Ballpoint Pen Pack,Stationery,3.0,99.0,02-07-2024,Returned
+360,131,Ballpoint Pen Pack,Stationery,4.0,99.0,21/10/2023,Pending
+281,46,Running Shoes,Footwear,5.0,2199.0,29/04/2023,returned
+137,84,Laptop Stand,Accessories,4.0,899.0,05-16-2024,cancelled
+133,116,Study Table,Furniture,1.0,4200.0,2023-04-28,cancelled
+73,104,Yoga Mat,Fitness,,,,
+540,129,Running Shoes,Footwear,1.0,2199.0,29/06/2024,returned
+147,53,Yoga Mat,Fitness,2.0,799.0,29/06/2024,PENDING
+406,101,Ballpoint Pen Pack,Stationery,5.0,99.0,18/03/2024,Returned
+50,91,Wireless Mouse,Electronics,1.0,499.0,26/04/2024,Completed
+196,150,Laptop Stand,Accessories,2.0,899.0,09-30-2023,Completed
+379,25,Running Shoes,Footwear,2.0,2199.0,16/11/2023,pending
+283,14,Water Bottle,Accessories,1.0,349.0,14/06/2023,Cancelled
+380,141,Running Shoes,Footwear,1.0,2199.0,23/07/2023,completed
+250,12,Office Chair,Furniture,3.0,5499.0,20/06/2024,returned
+315,92,Wireless Mouse,Electronics,2.0,499.0,28/09/2023,Pending
+455,81,Bluetooth Speaker,Electronics,1.0,1799.0,01/09/2023,RETURNED
+456,78,USB-C Cable,Electronics,1.0,Rs.199.0,2023-07-26,returned
+164,29,Laptop Stand,Accessories,4.0,Rs.899.0,13/01/2023,Cancelled
+300,28,Office Chair,Furniture,3.0,5499.0,24/03/2024,returned
+548,48,Laptop Stand,Accessories,5.0,899.0,2023-12-19,CANCELLED
+204,33,USB-C Cable,Electronics,1.0,199.0,02-05-2024,Completed
+516,97,Desk Lamp,Furniture,0.0,699.0,2023-01-08,completed
+5,99,Office Chair,Furniture,3.0,5499.0,03/06/2023,completed
+311,20,Bluetooth Speaker,Electronics,1.0,1799.0,02-01-2023,returned
+460,80,Wireless Mouse,Electronics,5.0,499.0,03/08/2023,Pending
+542,29,Bluetooth Speaker,Electronics,2.0,1799.0,06-17-2024,COMPLETED
+190,33,Mechanical Keyboard,Electronics,3.0,2499.0,2023-02-21,returned
+113,129,Bluetooth Speaker,Electronics,3.0,1799.0,19/03/2023,RETURNED
+66,36,Mechanical Keyboard,Electronics,,,,
+116,40,Bluetooth Speaker,Electronics,4.0,1799.0,06/01/2023,RETURNED
+242,23,Laptop Stand,Accessories,3.0,899.0,06/03/2024,CANCELLED
+509,62,Ballpoint Pen Pack,Stationery,4.0,99.0,12/11/2023,Returned
+176,129,Water Bottle,Accessories,,,,
+224,122,Wireless Mouse,Electronics,2.0,499.0,2024-02-16,RETURNED
+350,81,Ballpoint Pen Pack,Stationery,5.0,99.0,07/06/2024,Returned
+189,22,Backpack,Accessories,5.0,1599.0,2023-01-23,pending
+178,119,Study Table,Furniture,5.0,4200.0,07-20-2023,Pending
+82,1,Bluetooth Speaker,Electronics,2.0,Rs.1799.0,12-19-2023,completed
+34,67,Bluetooth Speaker,Electronics,4.0,1799.0,2024-05-17,Completed
+99,121,Desk Lamp,Furniture,3.0,699.0,2024-02-28,pending
+118,91,Running Shoes,Footwear,1.0,2199.0,2024-01-30,CANCELLED
+216,95,USB-C Cable,Electronics,4.0,199.0,2023-09-27,cancelled
+361,87,Notebook Set,Stationery,5.0,149.0,2023-03-15,PENDING
+75,3,Office Chair,Furniture,3.0,Rs.5499.0,02/05/2023,Cancelled
+233,105,Running Shoes,Footwear,1.0,2199.0,10/01/2023,pending
+448,151,Ballpoint Pen Pack,Stationery,1.0,99.0,29/02/2024,COMPLETED
+470,63,Running Shoes,Footwear,2.0,2199.0,2023-12-15,RETURNED
+297,7,Ballpoint Pen Pack,Stationery,3.0,Rs.99.0,02/07/2023,completed
+436,135,Bluetooth Speaker,Electronics,4.0,1799.0,13/06/2023,Returned
+172,110,Office Chair,Furniture,5.0,5499.0,08-13-2024,COMPLETED
+500,83,Office Chair,Furniture,2.0,5499.0,05/03/2023,RETURNED
+443,93,Dumbbell Set,Fitness,1.0,2999.0,13/01/2024,COMPLETED
+248,52,Bluetooth Speaker,Electronics,3.0,1799.0,2024-06-27,completed
+453,54,Backpack,Accessories,3.0,1599.0,2023-12-29,PENDING
+331,2,Backpack,Accessories,5.0,Rs.1599.0,07-30-2023,CANCELLED
+203,144,Bluetooth Speaker,Electronics,5.0,1799.0,29/06/2023,cancelled
+193,99,USB-C Cable,Electronics,4.0,199.0,2024-06-22,COMPLETED
+367,120,Yoga Mat,Fitness,5.0,799.0,05-19-2023,pending
+414,67,Running Shoes,Footwear,4.0,2199.0,19/01/2023,COMPLETED
+209,148,Water Bottle,Accessories,2.0,Rs.349.0,04/02/2023,COMPLETED
+155,34,Dumbbell Set,Fitness,3.0,2999.0,2023-10-08,CANCELLED
+106,25,Running Shoes,Footwear,2.0,2199.0,16/09/2023,CANCELLED
+240,57,Water Bottle,Accessories,5.0,349.0,01-03-2024,Cancelled
+149,33,Bluetooth Speaker,Electronics,2.0,1799.0,09-11-2023,RETURNED
+156,43,Wireless Mouse,Electronics,4.0,499.0,28/08/2023,completed
+397,114,Dumbbell Set,Fitness,3.0,2999.0,29/11/2023,returned
+419,61,Running Shoes,Footwear,3.0,2199.0,2024-02-01,Cancelled
+200,34,Study Table,Furniture,2.0,4200.0,2023-11-28,Completed
+392,19,Wireless Mouse,Electronics,2.0,499.0,23/03/2023,COMPLETED
+20,147,Notebook Set,Stationery,2.0,149.0,2024-01-05,COMPLETED
+457,124,Dumbbell Set,Fitness,5.0,2999.0,05-10-2024,CANCELLED
+104,117,Study Table,Furniture,1.0,4200.0,05-09-2024,Returned
+375,73,Office Chair,Furniture,2.0,5499.0,2023-08-27,Pending
+373,137,Desk Lamp,Furniture,3.0,699.0,2023-07-06,Cancelled
+114,70,Desk Lamp,Furniture,4.0,699.0,20/01/2024,pending
+376,88,Notebook Set,Stationery,3.0,149.0,16/01/2024,COMPLETED
+410,109,Study Table,Furniture,3.0,4200.0,25/01/2023,PENDING
+261,12,Wireless Mouse,Electronics,2.0,499.0,02/01/2024,cancelled
+55,101,Backpack,Accessories,3.0,1599.0,06-05-2024,returned
+245,146,Dumbbell Set,Fitness,4.0,2999.0,2023-07-04,RETURNED
+546,96,Office Chair,Furniture,,,,
+477,92,Mechanical Keyboard,Electronics,3.0,2499.0,02-08-2024,cancelled
+513,57,Mechanical Keyboard,Electronics,2.0,2499.0,16/02/2024,completed
+184,52,USB-C Cable,Electronics,5.0,199.0,05/04/2024,CANCELLED
+7,33,Water Bottle,Accessories,5.0,349.0,04/06/2024,COMPLETED
+415,73,Laptop Stand,Accessories,5.0,899.0,2023-01-09,returned
+301,41,Running Shoes,Footwear,2.0,2199.0,12/07/2024,PENDING
+85,138,Notebook Set,Stationery,5.0,149.0,2023-01-04,CANCELLED
+424,82,Dumbbell Set,Fitness,4.0,2999.0,2023-10-08,Pending
+211,124,Bluetooth Speaker,Electronics,1.0,1799.0,2024-03-20,Completed
+446,74,Notebook Set,Stationery,5.0,149.0,08-11-2024,Cancelled
+442,46,USB-C Cable,Electronics,3.0,199.0,08-09-2024,PENDING
+101,63,Ballpoint Pen Pack,Stationery,5.0,99.0,21/09/2023,RETURNED
+51,68,Bluetooth Speaker,Electronics,3.0,1799.0,2024-02-15,PENDING
+210,27,Mechanical Keyboard,Electronics,3.0,2499.0,03-18-2023,COMPLETED
+503,19,Backpack,Accessories,3.0,Rs.1599.0,2024-05-24,Completed
+479,40,Office Chair,Furniture,2.0,Rs.5499.0,2023-01-17,returned
+341,24,Running Shoes,Footwear,3.0,2199.0,19/08/2024,CANCELLED
+168,53,Desk Lamp,Furniture,2.0,699.0,09/03/2023,returned
+487,149,USB-C Cable,Electronics,5.0,199.0,28/01/2023,Returned
+134,43,Dumbbell Set,Fitness,2.0,2999.0,12-05-2023,RETURNED
+332,40,Notebook Set,Stationery,5.0,149.0,03-09-2024,cancelled
+382,3,Wireless Mouse,Electronics,5.0,499.0,08/06/2023,Completed
+427,126,Ballpoint Pen Pack,Stationery,2.0,99.0,2024-02-23,CANCELLED
+135,104,Water Bottle,Accessories,2.0,349.0,2024-02-10,PENDING
+97,31,Bluetooth Speaker,Electronics,4.0,1799.0,29/07/2023,pending
+264,146,Water Bottle,Accessories,4.0,349.0,01-03-2024,completed
+2,129,USB-C Cable,Electronics,1.0,199.0,12-18-2023,completed
+422,52,Yoga Mat,Fitness,2.0,799.0,2024-06-20,Returned
+6,90,Office Chair,Furniture,4.0,5499.0,28/03/2023,returned
+111,81,Wireless Mouse,Electronics,2.0,499.0,2024-02-12,Cancelled
+472,84,Running Shoes,Footwear,1.0,2199.0,2024-02-20,completed
+318,94,Backpack,Accessories,1.0,1599.0,08-17-2023,RETURNED
+169,62,Wireless Mouse,Electronics,2.0,499.0,04-09-2024,COMPLETED
+153,73,Study Table,Furniture,5.0,4200.0,11/05/2024,Completed
+399,115,Notebook Set,Stationery,,,,
+79,20,Dumbbell Set,Fitness,5.0,2999.0,2024-06-01,Pending
+175,10,Running Shoes,Footwear,4.0,2199.0,24/11/2023,completed
+257,68,Yoga Mat,Fitness,5.0,799.0,24/02/2024,Pending
+151,95,Ballpoint Pen Pack,Stationery,4.0,Rs.99.0,04-06-2023,returned
+362,82,Water Bottle,Accessories,3.0,349.0,09/02/2024,RETURNED
+338,15,Desk Lamp,Furniture,2.0,699.0,07-26-2023,Cancelled
+482,166,Yoga Mat,Fitness,2.0,799.0,07-13-2024,Cancelled
+53,87,Running Shoes,Footwear,3.0,2199.0,05/06/2024,Completed
+188,36,Mechanical Keyboard,Electronics,1.0,2499.0,2023-08-16,PENDING
+24,12,Desk Lamp,Furniture,2.0,699.0,11-14-2023,returned
+484,134,Dumbbell Set,Fitness,5.0,2999.0,03-21-2023,cancelled
+182,35,Water Bottle,Accessories,4.0,349.0,03-21-2024,Pending
+547,47,USB-C Cable,Electronics,2.0,199.0,11-21-2023,PENDING
+263,43,Mechanical Keyboard,Electronics,2.0,Rs.2499.0,2023-06-13,returned
+22,27,Desk Lamp,Furniture,5.0,699.0,15/02/2023,cancelled
+395,64,Backpack,Accessories,2.0,1599.0,04-19-2023,cancelled
+160,3,Backpack,Accessories,2.0,1599.0,05/06/2023,Returned
+181,12,Dumbbell Set,Fitness,2.0,2999.0,17/01/2024,completed
+68,122,Ballpoint Pen Pack,Stationery,2.0,99.0,10-20-2023,Completed
+347,46,Ballpoint Pen Pack,Stationery,3.0,99.0,2023-10-03,PENDING
+354,88,Study Table,Furniture,2.0,4200.0,17/01/2024,RETURNED
+383,24,Water Bottle,Accessories,5.0,349.0,2023-03-03,cancelled
+539,83,Study Table,Furniture,3.0,4200.0,2023-02-25,CANCELLED
+445,54,Backpack,Accessories,,,,
+140,36,Backpack,Accessories,4.0,1599.0,07-04-2024,pending
+402,103,Backpack,Accessories,2.0,1599.0,2024-05-09,returned
+398,83,Backpack,Accessories,2.0,1599.0,07-17-2024,CANCELLED
+221,18,Mechanical Keyboard,Electronics,4.0,2499.0,10-10-2023,Returned
+521,12,Wireless Mouse,Electronics,3.0,499.0,12-09-2023,Returned
+59,29,Laptop Stand,Accessories,1.0,899.0,02-27-2024,PENDING
+39,82,Water Bottle,Accessories,1.0,349.0,2023-12-19,Pending
+426,92,Mechanical Keyboard,Electronics,4.0,2499.0,04-25-2024,Cancelled
+226,126,Yoga Mat,Fitness,1.0,799.0,11-04-2023,RETURNED
+420,101,Water Bottle,Accessories,2.0,349.0,21/08/2023,pending
+521,12,Wireless Mouse,Electronics,3.0,499.0,12-09-2023,Returned
+532,4,Bluetooth Speaker,Electronics,4.0,1799.0,2023-10-30,Completed
+432,13,Laptop Stand,Accessories,3.0,899.0,20/10/2023,PENDING
+344,97,Backpack,Accessories,4.0,1599.0,04-14-2024,returned
+498,56,Backpack,Accessories,1.0,1599.0,14/05/2023,Pending
+485,88,Running Shoes,Footwear,1.0,2199.0,04-25-2024,CANCELLED
+534,104,USB-C Cable,Electronics,3.0,199.0,01-02-2023,COMPLETED
+298,67,Notebook Set,Stationery,4.0,149.0,2023-11-20,returned
+393,107,Yoga Mat,Fitness,3.0,Rs.799.0,09-30-2023,completed
+35,116,USB-C Cable,Electronics,4.0,199.0,11-24-2023,cancelled
+277,152,Running Shoes,Footwear,4.0,2199.0,2024-06-04,pending
+430,147,Backpack,Accessories,5.0,1599.0,02-09-2023,COMPLETED
+480,35,Mechanical Keyboard,Electronics,2.0,2499.0,04-11-2024,returned
+25,10,Desk Lamp,Furniture,2.0,699.0,02-18-2023,CANCELLED
+478,98,Notebook Set,Stationery,5.0,149.0,2023-05-23,RETURNED
+192,9,Backpack,Accessories,5.0,1599.0,25/05/2024,Returned
+255,3,Office Chair,Furniture,4.0,5499.0,10-04-2023,PENDING
+286,81,Running Shoes,Footwear,0.0,2199.0,2024-03-29,cancelled
+494,136,Water Bottle,Accessories,1.0,349.0,29/12/2023,CANCELLED
+507,46,Running Shoes,Footwear,1.0,2199.0,11-03-2023,Returned
+171,67,USB-C Cable,Electronics,3.0,199.0,10-03-2023,Completed
+295,50,Study Table,Furniture,5.0,4200.0,07-04-2024,completed
+87,29,Wireless Mouse,Electronics,4.0,499.0,2023-01-17,Pending
+268,41,Running Shoes,Footwear,4.0,2199.0,18/03/2023,Cancelled
+237,84,Yoga Mat,Fitness,3.0,799.0,2023-11-02,pending
+438,115,Office Chair,Furniture,2.0,5499.0,2023-07-27,Cancelled
+65,21,Study Table,Furniture,4.0,4200.0,2023-08-08,cancelled
+403,25,Backpack,Accessories,3.0,1599.0,2024-01-26,COMPLETED
+348,61,Bluetooth Speaker,Electronics,2.0,1799.0,2023-07-27,Cancelled
+321,30,Ballpoint Pen Pack,Stationery,4.0,99.0,2024-02-25,Pending
+243,119,Yoga Mat,Fitness,1.0,799.0,08-20-2024,COMPLETED
+95,49,Wireless Mouse,Electronics,3.0,499.0,2023-02-10,pending
+15,7,Notebook Set,Stationery,1.0,149.0,2024-01-31,Cancelled
+48,108,Laptop Stand,Accessories,2.0,899.0,2023-11-17,PENDING
+306,149,Ballpoint Pen Pack,Stationery,3.0,99.0,2023-08-29,cancelled
+269,72,Wireless Mouse,Electronics,5.0,499.0,2024-02-17,COMPLETED
+533,79,USB-C Cable,Electronics,4.0,199.0,25/01/2023,Returned
+227,107,Backpack,Accessories,1.0,1599.0,02-21-2024,returned
+491,106,Desk Lamp,Furniture,4.0,699.0,2023-06-21,Cancelled
+273,116,Mechanical Keyboard,Electronics,1.0,2499.0,16/12/2023,cancelled
+377,38,Wireless Mouse,Electronics,3.0,Rs.499.0,2024-04-26,PENDING
+26,95,Notebook Set,Stationery,4.0,149.0,31/01/2024,PENDING
+225,13,Bluetooth Speaker,Electronics,4.0,1799.0,21/01/2023,CANCELLED
+371,2,Running Shoes,Footwear,3.0,2199.0,23/03/2024,Pending
+109,128,Yoga Mat,Fitness,4.0,799.0,04-08-2023,Completed
+508,92,Ballpoint Pen Pack,Stationery,1.0,99.0,2023-07-14,Completed
+317,134,Water Bottle,Accessories,3.0,349.0,07-11-2024,PENDING
+202,78,Study Table,Furniture,2.0,4200.0,03-23-2024,returned
+166,68,Laptop Stand,Accessories,1.0,899.0,02-12-2024,cancelled
+174,30,Laptop Stand,Accessories,-1.0,899.0,28/04/2024,Returned
+185,92,Desk Lamp,Furniture,2.0,699.0,2023-05-03,pending
+90,83,Laptop Stand,Accessories,3.0,899.0,2024-06-17,RETURNED
+463,147,Laptop Stand,Accessories,,,,
+294,7,Dumbbell Set,Fitness,5.0,2999.0,04/06/2024,Returned
+105,168,Notebook Set,Stationery,0.0,149.0,2023-10-21,Returned
+370,3,Bluetooth Speaker,Electronics,4.0,1799.0,10/01/2023,cancelled
+511,19,Wireless Mouse,Electronics,2.0,Rs.499.0,2023-02-16,Pending
+247,23,USB-C Cable,Electronics,5.0,199.0,15/03/2024,Returned
+421,80,Dumbbell Set,Fitness,5.0,2999.0,07-31-2023,pending
+161,26,USB-C Cable,Electronics,1.0,199.0,15/03/2024,Pending
+89,139,Laptop Stand,Accessories,1.0,899.0,08-28-2023,cancelled
+215,102,Ballpoint Pen Pack,Stationery,4.0,99.0,11/07/2024,PENDING
+98,73,Notebook Set,Stationery,4.0,149.0,25/09/2023,RETURNED
+19,5,Water Bottle,Accessories,5.0,349.0,26/10/2023,completed
+471,88,Running Shoes,Footwear,2.0,2199.0,10/08/2024,completed
+191,8,Notebook Set,Stationery,4.0,149.0,11/07/2023,CANCELLED
+103,20,Yoga Mat,Fitness,1.0,799.0,2023-08-25,Pending
+385,6,Bluetooth Speaker,Electronics,4.0,1799.0,10/02/2023,returned
+186,11,Laptop Stand,Accessories,3.0,899.0,31/12/2023,completed
+30,15,Mechanical Keyboard,Electronics,4.0,2499.0,2023-06-13,pending
+512,13,Dumbbell Set,Fitness,3.0,2999.0,06-24-2023,Completed
+21,12,Water Bottle,Accessories,4.0,349.0,17/01/2023,COMPLETED
+271,10,Running Shoes,Footwear,-1.0,2199.0,11-08-2023,pending
+416,93,Yoga Mat,Fitness,0.0,799.0,01-25-2024,COMPLETED
+259,131,Mechanical Keyboard,Electronics,1.0,2499.0,12/04/2024,CANCELLED
+238,15,Desk Lamp,Furniture,5.0,699.0,05-24-2023,completed
+36,139,Office Chair,Furniture,3.0,5499.0,28/06/2023,Pending
+145,56,Notebook Set,Stationery,1.0,149.0,11/09/2023,COMPLETED
+46,37,Study Table,Furniture,3.0,4200.0,2024-02-13,cancelled
+88,9,Ballpoint Pen Pack,Stationery,5.0,99.0,09-08-2023,COMPLETED
+381,29,Laptop Stand,Accessories,,,,
+280,142,Water Bottle,Accessories,2.0,349.0,10-25-2023,cancelled
+353,84,Study Table,Furniture,5.0,4200.0,2023-09-27,CANCELLED
+441,90,Wireless Mouse,Electronics,2.0,499.0,02/11/2023,Completed
+100,67,Running Shoes,Footwear,,,,
+527,120,Ballpoint Pen Pack,Stationery,4.0,99.0,10-30-2023,pending
+262,88,USB-C Cable,Electronics,1.0,199.0,06/10/2023,RETURNED
+356,39,Ballpoint Pen Pack,Stationery,1.0,99.0,06-13-2024,CANCELLED
+452,119,Desk Lamp,Furniture,4.0,Rs.699.0,17/06/2024,cancelled
+440,21,Backpack,Accessories,0.0,1599.0,2024-07-24,Completed
+329,124,Desk Lamp,Furniture,4.0,699.0,2024-08-12,Returned
+390,12,Yoga Mat,Fitness,2.0,Rs.799.0,20/04/2023,Pending
+328,1,Dumbbell Set,Fitness,4.0,2999.0,02-14-2023,Returned
+352,45,Ballpoint Pen Pack,Stationery,1.0,99.0,2023-01-09,PENDING
+52,19,Notebook Set,Stationery,5.0,149.0,2023-05-02,COMPLETED
+488,20,Yoga Mat,Fitness,3.0,799.0,09/10/2023,completed
+412,22,Mechanical Keyboard,Electronics,1.0,2499.0,01/06/2023,COMPLETED
+290,82,Running Shoes,Footwear,2.0,2199.0,2024-06-01,returned
+127,62,Office Chair,Furniture,2.0,5499.0,17/03/2023,returned
+108,9,Mechanical Keyboard,Electronics,4.0,2499.0,02-27-2023,completed
+38,17,Office Chair,Furniture,4.0,5499.0,22/06/2024,returned
+220,43,Laptop Stand,Accessories,2.0,899.0,2024-03-21,pending
+296,55,Yoga Mat,Fitness,4.0,799.0,03-21-2024,completed
+177,80,Study Table,Furniture,1.0,Rs.4200.0,25/07/2023,cancelled
+407,22,Ballpoint Pen Pack,Stationery,5.0,99.0,2023-09-26,returned
+152,92,Yoga Mat,Fitness,1.0,799.0,2024-03-15,RETURNED
+431,11,Dumbbell Set,Fitness,2.0,2999.0,02-10-2023,returned
+239,76,Office Chair,Furniture,4.0,5499.0,08-20-2024,PENDING
+545,136,Yoga Mat,Fitness,5.0,799.0,16/05/2023,PENDING
+417,137,Mechanical Keyboard,Electronics,2.0,2499.0,07-28-2024,Completed
+314,43,Desk Lamp,Furniture,5.0,699.0,08-02-2024,pending
+446,74,Notebook Set,Stationery,5.0,149.0,08-11-2024,Cancelled
+447,128,Running Shoes,Footwear,4.0,2199.0,08-27-2023,Cancelled
+458,26,Yoga Mat,Fitness,5.0,799.0,07/02/2023,returned
+302,96,Wireless Mouse,Electronics,5.0,499.0,2023-02-12,returned
+77,123,USB-C Cable,Electronics,4.0,199.0,03-01-2024,returned
+492,30,Wireless Mouse,Electronics,2.0,499.0,05-02-2024,PENDING
+337,21,Backpack,Accessories,1.0,1599.0,02-15-2024,cancelled
+121,20,Study Table,Furniture,3.0,4200.0,05-22-2024,PENDING
+40,15,Yoga Mat,Fitness,1.0,799.0,15/06/2023,PENDING
+501,67,Yoga Mat,Fitness,3.0,Rs.799.0,07-25-2023,Returned
+425,7,Desk Lamp,Furniture,5.0,699.0,08-25-2023,Pending
+217,25,Mechanical Keyboard,Electronics,3.0,2499.0,08-21-2023,COMPLETED
+435,83,Bluetooth Speaker,Electronics,2.0,1799.0,04-27-2023,returned
+229,52,Yoga Mat,Fitness,,,,
+8,55,Study Table,Furniture,4.0,4200.0,2023-06-08,Cancelled
+92,135,Study Table,Furniture,4.0,4200.0,07-08-2023,Returned
+146,23,Ballpoint Pen Pack,Stationery,1.0,99.0,12-26-2023,Returned
+258,54,Bluetooth Speaker,Electronics,4.0,Rs.1799.0,2023-04-02,Returned
+173,93,Wireless Mouse,Electronics,4.0,499.0,11/06/2023,completed
+365,135,Desk Lamp,Furniture,1.0,699.0,03-28-2023,RETURNED
+522,14,Dumbbell Set,Fitness,5.0,2999.0,05-11-2024,Completed
+214,123,Laptop Stand,Accessories,1.0,899.0,2023-10-26,Returned
+93,77,Yoga Mat,Fitness,2.0,799.0,29/07/2024,returned
+303,22,Office Chair,Furniture,2.0,5499.0,2023-12-19,returned
+56,122,Yoga Mat,Fitness,1.0,799.0,03-02-2024,cancelled
+493,100,Ballpoint Pen Pack,Stationery,3.0,99.0,13/01/2023,RETURNED
+541,17,Laptop Stand,Accessories,4.0,899.0,03/07/2023,Completed
+291,24,Study Table,Furniture,2.0,4200.0,06/12/2023,Cancelled
+112,146,Yoga Mat,Fitness,4.0,799.0,01-29-2024,pending
+454,87,Notebook Set,Stationery,5.0,149.0,2024-02-03,COMPLETED
+526,92,Office Chair,Furniture,2.0,Rs.5499.0,2024-08-05,Cancelled
+413,29,Office Chair,Furniture,4.0,5499.0,2024-07-04,pending
+199,24,Wireless Mouse,Electronics,2.0,Rs.499.0,2024-05-04,cancelled
+122,78,Wireless Mouse,Electronics,4.0,499.0,04/12/2023,CANCELLED
+368,145,Notebook Set,Stationery,5.0,149.0,22/12/2023,Pending
+497,115,Study Table,Furniture,2.0,4200.0,2023-02-04,Completed
+359,90,Yoga Mat,Fitness,5.0,799.0,2024-07-05,CANCELLED
+405,11,Study Table,Furniture,,,,
+187,45,Wireless Mouse,Electronics,4.0,499.0,2024-07-17,COMPLETED
+251,88,Dumbbell Set,Fitness,4.0,2999.0,2024-02-18,Pending
+459,30,Wireless Mouse,Electronics,3.0,499.0,31/03/2023,Returned
+207,18,Study Table,Furniture,3.0,4200.0,19/02/2023,returned
+61,45,Ballpoint Pen Pack,Stationery,5.0,99.0,09-28-2023,Returned
+409,135,Laptop Stand,Accessories,2.0,899.0,11-28-2023,Completed
+234,3,Laptop Stand,Accessories,3.0,899.0,09/10/2023,RETURNED
+37,36,Laptop Stand,Accessories,4.0,899.0,13/01/2024,pending
+549,42,Running Shoes,Footwear,3.0,Rs.2199.0,2024-05-26,RETURNED
+4,87,Water Bottle,Accessories,5.0,349.0,2023-12-09,Cancelled
+279,88,Office Chair,Furniture,4.0,5499.0,08/06/2024,cancelled
+143,145,Wireless Mouse,Electronics,2.0,499.0,04/07/2024,PENDING
+158,31,Yoga Mat,Fitness,4.0,799.0,23/08/2023,completed
+515,107,USB-C Cable,Electronics,3.0,199.0,2024-08-18,Pending
+523,114,Backpack,Accessories,5.0,1599.0,2023-11-30,COMPLETED
+461,137,Study Table,Furniture,4.0,4200.0,11/06/2023,Completed
+150,69,Water Bottle,Accessories,4.0,Rs.349.0,06/04/2023,cancelled
+154,118,Wireless Mouse,Electronics,1.0,499.0,2024-04-12,Returned
+531,9,Notebook Set,Stationery,,,,
+467,67,Dumbbell Set,Fitness,3.0,2999.0,05/12/2023,RETURNED
+530,39,Dumbbell Set,Fitness,5.0,2999.0,2023-02-15,returned
+194,92,Ballpoint Pen Pack,Stationery,5.0,99.0,08-02-2024,CANCELLED
+74,64,Wireless Mouse,Electronics,3.0,499.0,01/10/2023,cancelled
+78,56,Desk Lamp,Furniture,2.0,699.0,03-25-2023,returned
+41,133,Dumbbell Set,Fitness,3.0,2999.0,18/07/2024,pending
+517,73,Notebook Set,Stationery,4.0,149.0,10-05-2023,RETURNED
+102,91,USB-C Cable,Electronics,2.0,199.0,07-09-2024,completed
+433,14,Bluetooth Speaker,Electronics,5.0,1799.0,2024-04-07,Completed
+125,145,Laptop Stand,Accessories,5.0,899.0,2024-07-17,returned
+10,43,Bluetooth Speaker,Electronics,4.0,1799.0,01/09/2023,cancelled
+520,119,Desk Lamp,Furniture,2.0,699.0,06-02-2023,RETURNED
+71,127,Dumbbell Set,Fitness,2.0,2999.0,2023-07-17,Cancelled
+252,34,Laptop Stand,Accessories,1.0,899.0,01-11-2024,COMPLETED
+406,101,Ballpoint Pen Pack,Stationery,5.0,99.0,18/03/2024,Returned
+126,75,Yoga Mat,Fitness,1.0,799.0,02-23-2024,Returned
+304,37,USB-C Cable,Electronics,2.0,199.0,2023-07-18,pending
+538,62,Running Shoes,Footwear,1.0,2199.0,08-17-2024,pending
+69,60,Running Shoes,Footwear,1.0,2199.0,2023-06-30,RETURNED
+489,45,Dumbbell Set,Fitness,5.0,2999.0,2024-01-14,cancelled
+43,87,Yoga Mat,Fitness,5.0,799.0,2023-03-25,cancelled
+124,75,Bluetooth Speaker,Electronics,4.0,1799.0,30/11/2023,CANCELLED
+83,18,Dumbbell Set,Fitness,4.0,2999.0,05-19-2023,RETURNED
+130,159,Laptop Stand,Accessories,5.0,899.0,2024-08-12,RETURNED
+342,50,Ballpoint Pen Pack,Stationery,4.0,99.0,02-21-2024,completed
+64,98,Dumbbell Set,Fitness,4.0,2999.0,30/05/2023,COMPLETED
+235,56,Ballpoint Pen Pack,Stationery,3.0,99.0,02-11-2024,Completed
+327,10,Dumbbell Set,Fitness,5.0,2999.0,05-08-2024,pending
+120,36,Office Chair,Furniture,3.0,5499.0,21/06/2023,CANCELLED
+307,50,Study Table,Furniture,,,,
+58,123,USB-C Cable,Electronics,5.0,199.0,2024-01-25,Pending
+285,100,Laptop Stand,Accessories,5.0,899.0,10-22-2023,COMPLETED
+148,75,Office Chair,Furniture,5.0,5499.0,2023-04-08,Returned
+320,72,Laptop Stand,Accessories,2.0,899.0,05-02-2023,PENDING
+323,104,Backpack,Accessories,5.0,1599.0,2023-10-18,PENDING
+128,130,Dumbbell Set,Fitness,4.0,2999.0,01-04-2024,Completed
+195,7,Study Table,Furniture,5.0,4200.0,2023-10-15,returned
+63,82,Ballpoint Pen Pack,Stationery,3.0,99.0,08/10/2023,completed
+537,11,Study Table,Furniture,3.0,4200.0,03-10-2023,Pending
+434,140,USB-C Cable,Electronics,4.0,199.0,03/07/2023,PENDING
+486,76,Office Chair,Furniture,2.0,5499.0,11-08-2023,Cancelled
+198,146,Backpack,Accessories,2.0,1599.0,05-19-2024,Cancelled
+343,76,Study Table,Furniture,,,,
+474,116,Running Shoes,Footwear,3.0,2199.0,2023-07-20,CANCELLED
+528,44,Backpack,Accessories,5.0,1599.0,18/06/2024,pending
+411,114,Backpack,Accessories,,,,
+451,123,Dumbbell Set,Fitness,4.0,2999.0,2024-05-08,returned
+32,40,Water Bottle,Accessories,4.0,349.0,03-20-2023,pending
+205,57,Water Bottle,Accessories,5.0,349.0,12-06-2023,Completed
+131,129,USB-C Cable,Electronics,3.0,199.0,30/10/2023,Completed
+265,34,Ballpoint Pen Pack,Stationery,4.0,99.0,2023-02-17,cancelled
+325,68,USB-C Cable,Electronics,3.0,199.0,2023-03-12,RETURNED
+162,22,Laptop Stand,Accessories,5.0,899.0,10-19-2023,completed
+496,47,Study Table,Furniture,-1.0,4200.0,13/01/2023,completed
+27,95,Dumbbell Set,Fitness,5.0,2999.0,2024-03-10,returned
+334,65,Office Chair,Furniture,5.0,5499.0,05-22-2023,completed
+76,129,Dumbbell Set,Fitness,3.0,2999.0,30/10/2023,Pending
+514,36,Study Table,Furniture,2.0,4200.0,2023-12-10,COMPLETED
+282,107,Water Bottle,Accessories,5.0,349.0,01-14-2023,Completed
+319,89,Ballpoint Pen Pack,Stationery,4.0,Rs.99.0,23/05/2023,Pending
+363,134,Ballpoint Pen Pack,Stationery,4.0,99.0,05-09-2023,pending
+336,2,Desk Lamp,Furniture,1.0,699.0,2024-03-21,COMPLETED
+366,73,Ballpoint Pen Pack,Stationery,2.0,99.0,2023-01-30,CANCELLED
+228,15,Running Shoes,Footwear,2.0,2199.0,2024-02-18,Completed

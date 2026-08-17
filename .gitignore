@@ -1,0 +1,19 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Logs (keep the folder, ignore generated log files)
+logs/*.log
+
+# OS / editor junk
+.DS_Store
+.idea/
+.vscode/
