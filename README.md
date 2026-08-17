@@ -240,6 +240,3 @@ end-to-end against the generated sample data and verified:
   valid SQL syntax against MySQL 8 (a live MySQL server was not
   available in the build environment — connect and load end-to-end
   once you have MySQL running locally, following the steps above).
-
-ce
-> sales trends and top customers.
